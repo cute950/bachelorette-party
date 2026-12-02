@@ -109,7 +109,7 @@ const resumeMusic = async () => {
 
 <template>
   <!-- Скрытый аудиоплеер -->
-  <audio ref="audioRef" src="/audio/audio_1.mp3" loop preload="auto"></audio>
+  <audio ref="audioRef" src="./audio/audio_1.mp3" loop preload="auto"></audio>
   <button class="button-music" :class='{"is-active": isPlaying}' @click="toggleMusic">
     <img src="/images/Flute_Block.webp"/>
   </button>
