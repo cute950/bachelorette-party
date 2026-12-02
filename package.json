@@ -1,0 +1,22 @@
+{
+  "name": "bachelorette-party",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.15.0",
+    "pinia": "^4.1.0",
+    "vue": "^3.2.45",
+    "vue-router": "^5.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.10",
+    "sass": "^1.59.2",
+    "vite": "^8.3.5"
+  }
+}
